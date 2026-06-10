@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ملخص مبادئ ريادة الأعمال — الفصول 1 إلى 4</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --gold: #F5A623;
+    --dark-gold: #E0901A;
+    --deep: #1A1A2E;
+    --card-bg: #FFFFFF;
+    --page-bg: #F7F4EE;
+    --text: #1C1C1C;
+    --muted: #555;
+    --tag-green: #2E7D32;
+    --tag-blue: #0277BD;
+    --tag-red: #C62828;
+    --tag-purple: #6A1B9A;
+    --border: #E8E0D0;
+  }
+
+  body {
+    font-family: 'Cairo', 'Segoe UI', sans-serif;
+    background: var(--page-bg);
+    color: var(--text);
+    line-height: 1.75;
+    font-size: 15px;
+  }
+
+  /* NAV */
+  nav {
+    background: var(--deep);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 54px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  }
+  nav .brand {
+    color: var(--gold);
+    font-weight: 900;
+    font-size: 17px;
+    letter-spacing: 0.5px;
+  }
+  nav .chapters {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  nav a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 13px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    transition: all .2s;
+  }
+  nav a:hover { background: var(--gold); color: #fff; }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, var(--deep) 0%, #2a2a50 60%, #1A1A2E 100%);
+    color: #fff;
+    padding: 52px 24px 44px;
+    text-align: center;
+  }
+  .hero .badge {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--deep);
+    font-weight: 700;
+    font-size: 12px;
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+    letter-spacing: 1px;
+  }
+  .hero h1 {
+    font-size: clamp(22px, 5vw, 34px);
+    font-weight: 900;
+    margin-bottom: 10px;
+  }
+  .hero p {
+    color: #bbb;
+    font-size: 15px;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  /* CHAPTERS NAV STRIP */
+  .chapter-strip {
+    display: flex;
+    overflow-x: auto;
+    gap: 12px;
+    padding: 16px 20px;
+    background: var(--deep);
+    border-bottom: 3px solid var(--gold);
+  }
+  .chapter-strip a {
+    white-space: nowrap;
+    background: rgba(255,255,255,0.07);
+    color: #eee;
+    border: 1px solid rgba(245,166,35,0.3);
+    border-radius: 6px;
+    padding: 6px 16px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all .2s;
+  }
+  .chapter-strip a:hover { background: var(--gold); color: var(--deep); border-color: var(--gold); }
+
+  /* MAIN LAYOUT */
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 32px 16px 60px;
+  }
+
+  /* CHAPTER HEADER */
+  .ch-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 44px 0 20px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid var(--gold);
+  }
+  .ch-num {
+    background: var(--gold);
+    color: var(--deep);
+    font-weight: 900;
+    font-size: 22px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .ch-header h2 { font-size: 20px; font-weight: 900; color: var(--deep); }
+  .ch-header small { display: block; color: var(--muted); font-size: 13px; }
+
+  /* SECTION TITLE */
+  .sec-title {
+    font-size: 15px;
+    font-weight: 900;
+    color: var(--deep);
+    border-right: 4px solid var(--gold);
+    padding-right: 10px;
+    margin: 28px 0 14px;
+  }
+
+  /* CARDS */
+  .cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 20px;
+    border: 1px solid var(--border);
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  }
+  .card .card-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border-radius: 3px;
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+  .card h3 { font-size: 15px; font-weight: 700; margin-bottom: 6px; color: var(--deep); }
+  .card p { font-size: 14px; color: var(--muted); line-height: 1.65; }
+
+  .label-def { background: #FFF8E1; color: #E65100; }
+  .label-ben { background: #E8F5E9; color: var(--tag-green); }
+  .label-ch  { background: #FCE4EC; color: var(--tag-red); }
+  .label-tip { background: #EDE7F6; color: var(--tag-purple); }
+  .label-ex  { background: #E3F2FD; color: var(--tag-blue); }
+
+  /* HIGHLIGHT BOX */
+  .highlight {
+    background: #FFF8E1;
+    border: 2px solid var(--gold);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin: 16px 0;
+  }
+  .highlight p { font-size: 14px; color: var(--text); }
+  .highlight strong { color: var(--dark-gold); }
+
+  /* TABLE */
+  .tbl { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+  .tbl th {
+    background: var(--deep);
+    color: #fff;
+    padding: 10px 14px;
+    text-align: right;
+    font-weight: 700;
+  }
+  .tbl td { padding: 9px 14px; border-bottom: 1px solid var(--border); }
+  .tbl tr:nth-child(even) td { background: #F9F7F2; }
+  .tbl tr:hover td { background: #FFF8E1; }
+
+  /* LIST */
+  .item-list { list-style: none; padding: 0; margin: 10px 0; }
+  .item-list li {
+    padding: 9px 14px 9px 10px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 14px;
+    color: var(--text);
+  }
+  .item-list li:last-child { border-bottom: none; }
+  .item-list li::before {
+    content: '◆';
+    color: var(--gold);
+    font-size: 10px;
+    margin-top: 4px;
+    flex-shrink: 0;
+  }
+  .item-list li strong { color: var(--deep); }
+
+  /* SWOT */
+  .swot-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 14px 0;
+  }
+  .swot-box {
+    border-radius: 8px;
+    padding: 14px 16px;
+    font-size: 14px;
+  }
+  .swot-box .swot-title { font-weight: 700; font-size: 15px; margin-bottom: 6px; }
+  .sw-s { background: #E3F2FD; } .sw-s .swot-title { color: #0277BD; }
+  .sw-w { background: #FCE4EC; } .sw-w .swot-title { color: #C62828; }
+  .sw-o { background: #E8F5E9; } .sw-o .swot-title { color: #2E7D32; }
+  .sw-t { background: #FFF8E1; } .sw-t .swot-title { color: #E65100; }
+
+  /* STEPS */
+  .steps { counter-reset: step; display: flex; flex-direction: column; gap: 10px; margin: 14px 0; }
+  .step {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 16px;
+    font-size: 14px;
+  }
+  .step-num {
+    background: var(--gold);
+    color: var(--deep);
+    font-weight: 900;
+    font-size: 15px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .step-body strong { display: block; font-size: 14px; font-weight: 700; color: var(--deep); margin-bottom: 3px; }
+  .step-body p { color: var(--muted); font-size: 13px; }
+
+  /* TAGS */
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+  .tag {
+    background: var(--deep);
+    color: #eee;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 5px 14px;
+    border-radius: 20px;
+    border: 1px solid rgba(245,166,35,0.4);
+  }
+
+  /* DIVIDER */
+  .div { height: 1px; background: var(--border); margin: 20px 0; }
+
+  /* FOOTER */
+  footer {
+    background: var(--deep);
+    color: #888;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+    border-top: 3px solid var(--gold);
+  }
+
+  @media (max-width: 600px) {
+    .cards { grid-template-columns: 1fr; }
+    .swot-grid { grid-template-columns: 1fr; }
+    nav .chapters { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="brand">📚 ريادة الأعمال</span>
+  <div class="chapters">
+    <a href="#ch1">الفصل 1</a>
+    <a href="#ch2">الفصل 2</a>
+    <a href="#ch3">الفصل 3</a>
+    <a href="#ch4">الفصل 4</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="badge">ملخص شامل للاختبار</div>
+  <h1>مبادئ ريادة الأعمال</h1>
+  <p>ملخص الفصول الأول حتى الرابع — المواد الجوهرية فقط، بدون أنشطة أو تمارين</p>
+</div>
+
+<div class="chapter-strip">
+  <a href="#ch1">الفصل الأول: مفاهيم ريادة الأعمال</a>
+  <a href="#ch2">الفصل الثاني: المشروع التجاري</a>
+  <a href="#ch3">الفصل الثالث: تحويل الأفكار إلى فرص</a>
+  <a href="#ch4">الفصل الرابع: خطة الأعمال</a>
+</div>
+
+<div class="container">
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- CHAPTER 1 -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<div id="ch1">
+  <div class="ch-header">
+    <div class="ch-num">1</div>
+    <div>
+      <h2>الفصل الأول: مفاهيم ريادة الأعمال</h2>
+      <small>العمل الحر · تعريف ريادة الأعمال · الفوائد · التحديات · رائد الأعمال وصفاته</small>
+    </div>
+  </div>
+
+  <!-- الوحدة 1: العمل الحر -->
+  <div class="sec-title">📌 الوحدة الأولى: العمل الحر</div>
+  <div class="cards">
+    <div class="card">
+      <span class="card-label label-def">تعريف</span>
+      <h3>العمل الحر</h3>
+      <p>الأعمال التي تُدار من طرف أشخاص يعملون لحساباتهم الشخصية. الشخص يعمل لمصلحة نفسه وليس لصالح جهة أو شركة.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-def">تعريف قاموس كامبريدج</span>
+      <h3>العمل الحر</h3>
+      <p>«العمل المحدد لعدة منظمات بدلًا من الالتزام بالعمل طوال الوقت لمنظمة واحدة.»</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-ex">أمثلة</span>
+      <h3>أمثلة على العمل الحر</h3>
+      <p>محل تجاري لبيع الجوالات · بيع المنتجات عبر الإنترنت · امتلاك محل في أحد الأسواق التجارية.</p>
+    </div>
+  </div>
+
+  <div class="highlight">
+    <p>🔑 <strong>أنواع العمل الحر:</strong> قد يكون العمل الحر <strong>مستقلًا كاملًا</strong> (كعمل أساسي مطلق) أو <strong>مستقلًا جزئيًا</strong> (جانبيًا إلى جانب وظيفة أساسية).</p>
+  </div>
+
+  <!-- الوحدة 2: تعريف ريادة الأعمال -->
+  <div class="sec-title">📌 الوحدة الثانية: تعريف ريادة الأعمال</div>
+
+  <div class="highlight">
+    <p>⚠️ <strong>للاختبار: ثلاثة تعريفات للريادة وثلاثة عناصر أساسية</strong></p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <span class="card-label label-def">تعريف Burch 1986</span>
+      <h3>ريادة الأعمال</h3>
+      <p>«مجموعة أنشطة تقدم على الاهتمام، وتوفير الفرص، وتلبية الحاجات والرغبات من خلال الإبداع وإنشاء المنشآت.»</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-def">تعريف Dolling 1995</span>
+      <h3>ريادة الأعمال</h3>
+      <p>«عملية إيجاد منظمة اقتصادية مبدعة من أجل تحقيق الربح أو النمو تحت ظروف المخاطرة وعدم التأكد.»</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-def">تعريف الشميمري والمبيريك 2010</span>
+      <h3>ريادة الأعمال</h3>
+      <p>«إنشاء عمل حر يتسم بالإبداع، ويتصف بالمخاطرة.»</p>
+    </div>
+  </div>
+
+  <div class="sec-title">🔺 العناصر الثلاثة الأساسية في تعريف ريادة الأعمال</div>
+  <div class="cards">
+    <div class="card">
+      <span class="card-label label-tip">عنصر 1</span>
+      <h3>🕊️ حُر</h3>
+      <p>العمل الريادي هو نشاط ينصب على إنشاء عمل حر، يعني الاستقلالية وإدارة الموارد بكفاءة.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-tip">عنصر 2</span>
+      <h3>💡 إبداع</h3>
+      <p>تقديم شيء جديد أو ابتكار نشاط اقتصادي وإداري جديد، أهلية متميزة لتقديم شيء مختلف.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-tip">عنصر 3</span>
+      <h3>⚡ مخاطرة</h3>
+      <p>ريادة الأعمال تتسم بنوع من المخاطرة المدروسة — وليست مخاطرة عشوائية.</p>
+    </div>
+  </div>
+
+  <!-- الوحدة 3: فوائد ريادة الأعمال -->
+  <div class="sec-title">📌 الوحدة الثالثة: فوائد ريادة الأعمال</div>
+  <ul class="item-list">
+    <li><strong>1. الاستقلالية:</strong> ملكية المشروع تتيح لرائد الأعمال الاستقلالية والحرية لتحقيق ما يصبو إليه — أن يكون سيد قراره.</li>
+    <li><strong>2. فرصة للتميز:</strong> تحقيق أهداف متميزة عن الآخرين، كمشروع يجمع بين الأهداف الاجتماعية والرغبة في مستوى معيشي لائق.</li>
+    <li><strong>3. تحقيق أقصى الطموحات:</strong> رواد الأعمال يجدون في استثماراتهم فرصة للتعبير عن الذات وتحقيقها. امتلاك الاستثمار يمنحهم الشعور بالقوة والتمكن.</li>
+    <li><strong>4. فرصة تحقيق أرباح:</strong> الأرباح من أهم الدوافع لإنشاء هذه المشروعات. الرواد لا يطمحون لمجتمع الثراء بقدر ما يحلمون بتحقيق ثروات جيدة.</li>
+    <li><strong>5. فرصة للمساهمة في المجتمع:</strong> ملاك المشروعات الصغرى يتمتعون في الغالب بالاحترام والثقة في مجتمعاتهم وبلدانهم، ولعملهم أثر مهم في الاقتصاد الوطني.</li>
+    <li><strong>6. إيجاد فرص عمل أخرى:</strong> الريادة لا تقدم للرائد عملًا فحسب، بل تجعله قادرًا على إيجاد فرص عمل للآخرين — غالبًا في مجالات الهوايات التي يحبها.</li>
+  </ul>
+
+  <!-- الوحدة 4: تحديات ريادة الأعمال -->
+  <div class="sec-title">📌 الوحدة الرابعة: تحديات ريادة الأعمال</div>
+  <ul class="item-list">
+    <li><strong>1. عدم استقرار الدخل:</strong> إنشاء مشروع لا يضمن دخلًا كافيًا. بعض المشروعات تكسب بحدود ضئيلة في المراحل الأولى. الدخل غير مضمون كما في العمل الوظيفي.</li>
+    <li><strong>2. المخاطرة (خسارة الاستثمار بأكمله):</strong> نسبة فشل المشروعات الصغيرة مرتفعة — 35% تفشل خلال العامين الأولين، 54% تفشل خلال أربعة أعوام (إحصاءات أمريكا).</li>
+    <li><strong>3. ساعات العمل الطويلة:</strong> أي استثمار يتطلب ساعات عمل جادة وطويلة. رائد الأعمال يمضي جل وقته بتفاصيل المشروع في السنوات الأولى.</li>
+    <li><strong>4. مستوى ارتباطات عائلية أقل:</strong> الحياة الاجتماعية والأسرية ستأتي بالدرجة الثانية. معظم المشروعات تُطلق بين عمر 25–39 سنة.</li>
+    <li><strong>5. المعاناة من ضغط العمل:</strong> امتلاك مشروع صغير يعد مكسبًا كبيرًا لكنه شاقٌّ ومنهك. الفشل سيكون قاسيًا لأن الرائد استثمر كل ما يملك.</li>
+    <li><strong>6. المسؤولية الكاملة:</strong> رائد الأعمال مرغم على اتخاذ قرارات بقضايا وأمور ليس متخصصًا فيها، وكثيرًا ما يواجه صعوبة في إيجاد مرشدين.</li>
+    <li><strong>7. الإحباط:</strong> تأسيس المشروع يتطلب تضحية كبيرة وصبرًا طويلًا. الشعور بالإحباط متوقع لأن النتائج المبهرة لا تأتي عاجلًا — يجب الصبر والتفاؤل.</li>
+  </ul>
+
+  <!-- الوحدة 5: رائد الأعمال وصفاته -->
+  <div class="sec-title">📌 الوحدة الخامسة: رائد الأعمال وصفاته</div>
+  <div class="cards">
+    <div class="card">
+      <span class="card-label label-def">تعريف 1</span>
+      <h3>رائد الأعمال</h3>
+      <p>هو ذلك الشخص الذي يمتلك عمله ويديره بنفسه.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-def">تعريف 2</span>
+      <h3>رائد الأعمال</h3>
+      <p>هو ذلك الشخص الذي لديه القدرة لتحويل فكرة جديدة إلى ابتكار ومشروع ناجح.</p>
+    </div>
+  </div>
+
+  <div class="sec-title">🌟 الصفات السبع لرائد الأعمال</div>
+  <div class="tags">
+    <span class="tag">1 · الثقة بالنفس</span>
+    <span class="tag">2 · البحث عن أفكار جديدة</span>
+    <span class="tag">3 · الحماس</span>
+    <span class="tag">4 · لا يخشى الفشل</span>
+    <span class="tag">5 · يتقبل النقد</span>
+    <span class="tag">6 · المثابرة والإصرار</span>
+    <span class="tag">7 · القدرة على الإقناع</span>
+  </div>
+
+  <div class="cards" style="margin-top:14px;">
+    <div class="card">
+      <span class="card-label label-tip">صفة 1</span>
+      <h3>الثقة بالنفس</h3>
+      <p>يمتلك رواد الأعمال ثقة بأنفسهم تمكنهم من الالتزام بتحقيق أهدافهم. شخصية قوية وحازمة والتفاؤل يجعله يثق بنجاحه.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-tip">صفة 2</span>
+      <h3>البحث عن أفكار جديدة</h3>
+      <p>يحب التغيير والأفكار الجديدة، لا يحب التقليد والتكرار. يبحث باستمرار عن طرق مبتكرة لتحسين الأشياء.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-tip">صفة 3</span>
+      <h3>الحماس</h3>
+      <p>لديه طاقة إيجابية كبيرة تدفعه للإنجاز، طموح عالٍ ونشاط كبير. لا يحب الخمول والكسل والبقاء بلا عمل.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-tip">صفة 4</span>
+      <h3>لا يخشى الفشل</h3>
+      <p>الخوف من الفشل أحد العوائق الكبيرة — رائد الأعمال ينظر إلى الأمور بإيجابية وتفاؤل، يقبل المخاطرة المحسوبة التي تؤدي إلى نجاح كبير.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-tip">صفة 5</span>
+      <h3>يتقبل النقد</h3>
+      <p>لديه مرونة كبيرة لتقبل آراء الآخرين والاستفادة من نصائحهم ومشورتهم. يعد الانتقاد والرأي الآخر طريقًا للتحسين والتطوير.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-tip">صفة 6</span>
+      <h3>المثابرة والإصرار</h3>
+      <p>يعمل بإصرار ومثابرة حتى يصل إلى الهدف المطلوب. يرفض الانسحاب من المواقف الصعبة، يصبر على التحدي ويتجاوز العوائق.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-tip">صفة 7</span>
+      <h3>القدرة على الإقناع</h3>
+      <p>لديه القدرة على إقناع الآخرين بفكرته ووجهة نظره باقتدار. يستطيع جعل الآخرين يقبلون الفكرة ويستحسنونها.</p>
+    </div>
+  </div>
+
+  <div class="sec-title">🏅 صفات إضافية من مصدر المبيريك والشميمري</div>
+  <div class="tags">
+    <span class="tag">يتقدم على المخاطرة المحسوبة</span>
+    <span class="tag">صانع قرار</span>
+    <span class="tag">صانع أحلام</span>
+    <span class="tag">صاحب رؤية</span>
+    <span class="tag">يتمتع بالدافعية</span>
+    <span class="tag">يتملك الحماسة</span>
+    <span class="tag">يتمتع بالثقة</span>
+    <span class="tag">يتمتع بروح النشاط</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- CHAPTER 2 -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<div id="ch2">
+  <div class="ch-header">
+    <div class="ch-num">2</div>
+    <div>
+      <h2>الفصل الثاني: المشروع التجاري</h2>
+      <small>تعريف المشروع · أنواعه الأربعة · الكبير والصغير · الخصائص · عوامل النجاح · تجنب الفشل</small>
+    </div>
+  </div>
+
+  <!-- ص29: تعريف المشروع -->
+  <div class="sec-title">📌 الوحدة الأولى: ما هو المشروع التجاري؟</div>
+  <div class="highlight">
+    <p><strong>تعريف المشروع التجاري:</strong> «المشروع التجاري هو نشاط تستخدم فيه الموارد والأموال من أجل الحصول على منافع في زمن معين.»</p>
+    <p style="margin-top:8px;font-size:13px;color:#777;">
+      ↙ <strong>الموارد:</strong> الآلات والمعدات والمواد الخام والعاملون (الموارد البشرية)<br>
+      ↙ <strong>الأموال:</strong> رأس المال<br>
+      ↙ <strong>المنافع:</strong> الإيرادات والأرباح التي يجنيها المستثمر<br>
+      ↙ <strong>الزمن المعين:</strong> عمر المشروع
+    </p>
+  </div>
+
+  <!-- ص30-31: المجالات الأربعة -->
+  <div class="sec-title">📌 المجالات التجارية الأربعة</div>
+  <div class="cards">
+    <div class="card">
+      <span class="card-label label-def">مجال 1</span>
+      <h3>التجارة</h3>
+      <p>تعتمد على إعادة البيع والوساطة سواء تجارة الجملة أو التجزئة أو التصدير والاستيراد.</p>
+      <p style="margin-top:6px;font-size:13px;color:var(--tag-blue);">أمثلة: محال التموينات (البقالة) · محال الملابس · كشك مستلزمات الجوال · متاجر إلكترونية صغيرة</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-def">مجال 2</span>
+      <h3>الصناعة</h3>
+      <p>تحويل المدخلات (مواد خام + آلات + عمال) إلى مخرجات (منتجات تامة) تُباع بالسوق.</p>
+      <p style="margin-top:6px;font-size:13px;color:var(--tag-blue);">أمثلة: صناعة الحرف اليدوية · تصنيع الحلوى والكعك · صناعة الأواني الزجاجية · الأثاث</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-def">مجال 3</span>
+      <h3>الخدمات</h3>
+      <p>منتجات غير ملموسة، لا تتطلب تخزينًا، ولا استثمارًا كبيرًا في المعدات — من أجذب المجالات للمشروعات الصغيرة.</p>
+      <p style="margin-top:6px;font-size:13px;color:var(--tag-blue);">أمثلة: السياحة والسفر · التجميل · غسيل الملابس · البرمجة · تصميم المواقع · تأجير الدراجات</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-def">مجال 4</span>
+      <h3>الزراعة</h3>
+      <p>تعتمد على منتجات الزراعة، وتتميز بأنها موسمية بحسب نوع المحاصيل.</p>
+      <p style="margin-top:6px;font-size:13px;color:var(--tag-blue);">أمثلة: مزرعة التمور · إنتاج الخضراوات · الورد · بيوت محمية صغيرة</p>
+    </div>
+  </div>
+
+  <!-- ص33: المشروع الكبير والصغير -->
+  <div class="sec-title">📌 الوحدة الثانية: المشروع الكبير والمشروع الصغير</div>
+  <table class="tbl">
+    <thead>
+      <tr><th>المشروع الكبير</th><th>المشروع الصغير</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>رأس مال كبير</td><td>رأس مال صغير</td></tr>
+      <tr><td>عدد العاملين كبير</td><td>عدد العاملين محدود</td></tr>
+      <tr><td>حجم المبيعات كبير</td><td>حجم المبيعات قليل</td></tr>
+    </tbody>
+  </table>
+
+  <div class="highlight">
+    <p><strong>تصنيف المشروعات في المملكة العربية السعودية:</strong></p>
+    <p style="margin-top:6px;font-size:14px;">
+      • <strong>متناهية الصغر:</strong> أقل من 5 عاملين، إيرادات أقل من 3 ملايين ريال سنويًا<br>
+      • <strong>الصغيرة:</strong> 6–49 موظفًا، إيرادات 3–40 مليون ريال<br>
+      • <strong>المتوسطة:</strong> 50–249 موظفًا، إيرادات 40–200 مليون ريال
+    </p>
+  </div>
+
+  <!-- ص34-35: خصائص المشروعات الصغيرة -->
+  <div class="sec-title">📌 خصائص المشروعات الصغيرة</div>
+  <ul class="item-list">
+    <li><strong>1. سهولة التأسيس:</strong> تكاليف تأسيسها وتشغيلها محدودة مقارنةً بالمنشآت الأكبر. إجراءات تكوينها غير مكلفة وتنظيمها بسيط.</li>
+    <li><strong>2. نمط الملكية المحلية:</strong> تُملك من أشخاص يقيمون ضمن المجتمع المحلي، مما يزيد استقرار العمالة ويتيح فرص وظائف للمقيمين في المنطقة.</li>
+    <li><strong>3. المعرفة التفصيلية بالعملاء والسوق:</strong> سوقها محدود نسبيًا مما يتيح المعرفة الشخصية بالعملاء واحتياجاتهم مباشرة — ميزة على المنشآت الكبيرة.</li>
+    <li><strong>4. قوة العلاقات بالمجتمع:</strong> تتميز بعلاقات قوية مع المجتمع المحلي. صاحب المشروع يعرف عملاءه ومستخدميه شخصيًا ويشارك في شؤون منطقته.</li>
+    <li><strong>5. مرونة الإدارة وسهولة الأنشطة:</strong> تنظيم بسيط بسبب محدودية العاملين، توزيع واضح للاختصاصات والمسؤوليات مع سرعة إسناد الصلاحيات.</li>
+  </ul>
+
+  <!-- ص37-41: عوامل نجاح المشروع -->
+  <div class="sec-title">📌 الوحدة الثالثة: عوامل نجاح المشروع</div>
+
+  <p style="font-size:14px;color:var(--muted);margin-bottom:12px;">تنقسم عوامل النجاح إلى ثلاثة محاور رئيسية:</p>
+
+  <div class="step-num" style="width:auto;border-radius:6px;padding:8px 14px;margin-bottom:10px;font-size:14px;display:inline-flex;">● العوامل الشخصية</div>
+  <ul class="item-list">
+    <li>طول مدة العمل اليومي مع سيادة نظام الدوامين في الغالب.</li>
+    <li>الانضباط في العمل من المتطلبات المهمة.</li>
+    <li>إجادة مهارات مثل اللغة الإنجليزية والحاسب الآلي والخلفية الإدارية.</li>
+    <li>الجدية من قبل المستثمر للتكيف مع ظروف العمل.</li>
+    <li>الحرص على اكتساب الخبرة الأدنى قبل تأسيس المشروع.</li>
+  </ul>
+
+  <div class="step-num" style="width:auto;border-radius:6px;padding:8px 14px;margin:14px 0 10px;font-size:14px;display:inline-flex;">● العوامل المتعلقة بالمنشأة</div>
+  <ul class="item-list">
+    <li><strong>دراسة الجدوى:</strong> أهم خطوة للإعداد — وضع خطة للمشروع ويجد أن من أهم المشكلات المسببة للفشل هي تجاهل هذه الدراسة.</li>
+    <li><strong>تطوير القدرات الإدارية:</strong> الإدارة الكفؤة تعتمد منهجًا صحيحًا لتحقيق الأهداف.</li>
+    <li><strong>تعزيز التسويق:</strong> معرفة السوق والفرص التسويقية والحرص على جودة المنتج وإرضاء العميل.</li>
+    <li><strong>الاهتمام بالتمويل والمحاسبة:</strong> وضع الخطط المالية الملائمة والتعامل مع الجوانب المالية بطريقة صحيحة.</li>
+    <li><strong>توظيف التقنية:</strong> أتمتة الأعمال الإدارية وتنظيم العمل وتجويده داخل المشروع.</li>
+  </ul>
+
+  <div class="step-num" style="width:auto;border-radius:6px;padding:8px 14px;margin:14px 0 10px;font-size:14px;display:inline-flex;">● العوامل المتعلقة بالبيئة</div>
+  <ul class="item-list">
+    <li>التخطيط الحكومي المركزي لأنشطة المشروعات الصغيرة — مثاله: إنشاء هيئة المشروعات الصغيرة في السعودية عام 1437هـ.</li>
+    <li>الدعم الحكومي لتطوير رواد الأعمال من خلال الجامعات والمعاهد المتخصصة.</li>
+    <li>دعم الاختراع والابتكار في الجامعات.</li>
+    <li>وجود قاعدة بيانات مركزية تتلاءم مع احتياجات المشروعات الصغيرة.</li>
+    <li>التنسيق مع الجهات التمويلية لوضع برامج تمويلية متنوعة.</li>
+  </ul>
+
+  <!-- ص40-41: كيف تتجنب الفشل -->
+  <div class="sec-title">📌 كيف يمكن تجنب الفشل؟</div>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-body">
+        <strong>افهم مشروعك بعمق</strong>
+        <p>ابنِ الخبرة والمعرفة المناسبة للنشاط الذي ستزاوله. اجمع كل المعلومات من الكتب والتقارير والإحصاءات وكل من له علاقة بالقطاع.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-body">
+        <strong>طور خطة عمل ملائمة (Business Plan)</strong>
+        <p>الخطة خارطة طريق للمشروع. كثيرًا من رواد الأعمال لا يخصصون وقتًا لتطوير هذه الخطة — وهي تساعد في التأكد من صحة الفروض قبل الاستثمار.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-body">
+        <strong>أدِر مصادر التمويل</strong>
+        <p>تطوير نظام عمل لاتخاذ القرارات الصحيحة. أول خطوة هي الحصول على رأس مال تأسيسي جيد لأن تكاليف التأسيس باهظة جدًا.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-body">
+        <strong>افهم القوائم المالية</strong>
+        <p>السجلات والقوائم المالية وسيلة إدارية صعبة — قراءتها الصحيحة تؤشر على صحة الاستثمار أو التعرف على المشكلات كانخفاض المبيعات وتدهور الأرباح.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">5</div>
+      <div class="step-body">
+        <strong>أدِر الأشخاص بنجاح</strong>
+        <p>معرفة إدارة الناس بنجاح من متطلبات المشروع. استقطاب كفاءات متدربة وتقديم حوافز ملائمة. كفاءة الأشخاص هي التي تحدد مدى نجاح المشروع.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">6</div>
+      <div class="step-body">
+        <strong>اهتم بنفسك</strong>
+        <p>نجاح أي مشروع يعتمد بشكل كبير على سلامتك وصحتك وتمتعك بصحة جيدة. أهم ما يمتلكه المستثمر هو وقته، وإدارة هذا الوقت تحقق النجاح.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ص42-43: خطوات إنشاء المشروع -->
+  <div class="sec-title">📌 الوحدة الرابعة: خطوات إنشاء المشروع الصغير</div>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-body">
+        <strong>تحديد المشروع</strong>
+        <p>تطوير الفكرة لتصبح فرصة، تحديد المنتج المختار، مدى حاجة السوق له، من هم العملاء، وكم رأس المال التقريبي.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-body">
+        <strong>الإعداد للمشروع</strong>
+        <p>وضع خطة الأعمال، تحديد العاملين بالمشروع، موقع المشروع، كيفية الإنتاج، الإيرادات والمصروفات المتوقعة.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-body">
+        <strong>تقييم خيارات المشروع</strong>
+        <p>تحديد مصادر التمويل، هل سيقترض رائد الأعمال؟ هل سيختار شريكًا؟ تحديد الشكل القانوني للمشروع وموقعه.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-body">
+        <strong>تنفيذ المشروع</strong>
+        <p>البرنامج الزمني لتنفيذ عمليات المشروع، متى سيبدأ، كيفية إدارة عملياته، تقسيم الأعمال بين فريق العمل.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">5</div>
+      <div class="step-body">
+        <strong>مراجعة المشروع وتقييمه</strong>
+        <p>تقييم أداء المشروع والعاملين فيه، ربحيته، مدى تحقيق أهدافه، وسائل المراقبة والسيطرة، ووضع خطة احتياطية للخروج.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- CHAPTER 3 -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<div id="ch3">
+  <div class="ch-header">
+    <div class="ch-num">3</div>
+    <div>
+      <h2>الفصل الثالث: تحويل الأفكار إلى فرص</h2>
+      <small>الاختراع والابتكار · مراحل تحويل الأفكار · تحليل السوق · SWOT</small>
+    </div>
+  </div>
+
+  <!-- الوحدة 1: الاختراع والابتكار -->
+  <div class="sec-title">📌 الوحدة الأولى: الاختراع والابتكار</div>
+  <div class="cards">
+    <div class="card">
+      <span class="card-label label-def">تعريف 1</span>
+      <h3>الاختراع</h3>
+      <p>هو كل فكرة جديدة مفيدة قابلة للتطبيق.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-def">تعريف 2</span>
+      <h3>الاختراع</h3>
+      <p>هو فكرة جديدة لحل مشكلة قائمة وقابلة للإنتاج الصناعي.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-def">تعريف</span>
+      <h3>الابتكار</h3>
+      <p>القدرة على تطوير فكرة أو عمل أو تصميم أو أسلوب أو أي شيء آخر بطريقة أفضل وأيسر وأكثر استخدامًا وجدوى. الابتكار يعتمد على التطبيق والاستخدام الواقعي.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-def">تعريف</span>
+      <h3>براءة الاختراع (Patent)</h3>
+      <p>حماية مؤقتة لفكرة جديدة مقبولة ومميزة لها الفائدة المجتمعية وإمكانية التطبيق. تمنح المخترع القوة القانونية لمنع أي شخص من استخدام الاختراع دون إذن أو رخصة.</p>
+    </div>
+  </div>
+
+  <div class="highlight">
+    <p><strong>الفرق بين الإبداع والابتكار:</strong> الإبداع = تقديم فكرة جديدة غير مسبوقة. الابتكار = تحويل الفكرة إلى تطبيق عملي.</p>
+    <p style="margin-top:6px;font-size:14px;"><strong>مثال:</strong> فكرة إنتاج سيارة تسير بالماء = تفكير إبداعي، أما إنتاج هذه السيارة وبيعها في السوق = ابتكار.</p>
+  </div>
+
+  <div class="sec-title">✅ معايير الحصول على براءة الاختراع</div>
+  <ul class="item-list">
+    <li>لا بد أن يكون الاختراع متضمنًا شيئًا جديدًا لم يسبق معرفته.</li>
+    <li>لا بد أن تتضمن الفكرة خطوات مبتكرة (ليست معلومة لأي شخص عادي).</li>
+    <li>لا بد أن يكون الاختراع ممكن التحويل إلى منتج تجاري أو صناعي.</li>
+    <li>ألا يكون الاختراع في مجالات محظورة أو غير مقبولة.</li>
+  </ul>
+
+  <div class="sec-title">📌 خصائص الإبداع والابتكار</div>
+  <ul class="item-list">
+    <li>الفكرة الإبداعية دائمًا صغيرة، ثم تمر بمراحل متعددة.</li>
+    <li>الإبداع يحتاج إلى دعم القادة، وإذا لم تصل فكرة الإبداع إليهم فلن ترى النور.</li>
+    <li>لا يقتصر الإبداع على الأذكياء فقط — الذكاء يرفع القدرة على الإبداع.</li>
+    <li>يجب أن يكون الإبداع حديثًا وجديدًا.</li>
+    <li>الإبداع موجود داخل كل فرد منا، لكن بدرجات مختلفة.</li>
+    <li>يهدف الإبداع إلى تحقيق فوائد ومنافع للفرد والمنظمة والمجتمع.</li>
+    <li>يمكن تنمية الإبداع ودعمه — ليس موروثًا فقط.</li>
+    <li>الفكرة الإبداعية يجب أن تخدم المجتمع والمستقبل.</li>
+    <li>الإبداع لا يقتصر على مجال التكنولوجيا، بل يشمل جميع المجالات الإدارية والاقتصادية.</li>
+  </ul>
+
+  <div class="sec-title">💡 عوامل دعم الإبداع والابتكار</div>
+  <div class="cards">
+    <div class="card">
+      <span class="card-label label-ben">عامل 1</span>
+      <h3>التعليم</h3>
+      <p>التعليم والتدريب على التفكير الإبداعي وحل المشكلات بطريقة مبدعة. الابتكار يتعزز إذا اعتاد الطلاب حل المشكلات الإبداعية عبر المجموعات.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-ben">عامل 2</span>
+      <h3>الأسرة</h3>
+      <p>تؤدي دورًا جوهريًا في تنمية سمات الابتكار — تشجع على ممارسة السلوكيات الريادية والتفكير الإبداعي وتعطي كل فرد حقه في التعبير عن الذات.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-ben">عامل 3</span>
+      <h3>التواصل مع المجتمع</h3>
+      <p>حلقة ربط مهمة بين التعليم والتطبيق. الأفكار المبتكرة يجب توصيلها للمجتمع لاختبارها ثم تطبيقها على أرض الواقع العملي.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-ben">عامل 4</span>
+      <h3>الجهات الداعمة</h3>
+      <p>المؤسسات العامة والخاصة تؤدي دورًا مهمًا في تنمية الابتكار — تقديم البرامج والأنشطة والفعاليات والمعارض المعززة للابتكار.</p>
+    </div>
+  </div>
+
+  <!-- الوحدة 2: مراحل تحويل الأفكار -->
+  <div class="sec-title">📌 الوحدة الثانية: مراحل تحويل الأفكار إلى فرص</div>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-body">
+        <strong>توليد الأفكار</strong>
+        <p>الوصول إلى فكرة المشروع الصغير هو نقطة البداية والأساس لنجاحه. الأفكار الجيدة هي المتناسبة مع البيئة والنابعة من رائد الأعمال نفسه.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-body">
+        <strong>صياغة الأفكار</strong>
+        <p>القدرة على شرح الفكرة والتعبير عنها بشكل واضح يحدد معالمها ويصف مكوناتها — لتتمكن من مشاركة الآخرين بها. معايير الصياغة الجيدة: واقعية، قابلة للقياس، محددة.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-body">
+        <strong>تقييم الأفكار — المعايير الخمسة</strong>
+        <p>ليس كل فكرة تُصبح مشروعًا ناجحًا. يُقيَّم وفق 5 معايير:<br>
+        <strong>(1)</strong> المعيار المالي: قدرتك المالية لتحويل الفكرة إلى مشروع<br>
+        <strong>(2)</strong> المعيار البشري: توافر الكفاءات<br>
+        <strong>(3)</strong> المعيار التسويقي: جاذبية الفكرة ووجود طلب كافٍ<br>
+        <strong>(4)</strong> المعيار الشخصي: حماسك ورغبتك<br>
+        <strong>(5)</strong> المعيار المعرفي: خبراتك ومعرفتك في مجال المشروع</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-body">
+        <strong>اختيار الفكرة</strong>
+        <p>تحديد الخيار المناسب، ثم زيارة واستشارة أشخاص يديرون أو يملكون مثل هذه الأنواع من الخيارات — الاستشارة أساسي للمسيرة وطلب العون من المولى القدير.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- الوحدة 3: التعرف إلى السوق -->
+  <div class="sec-title">📌 الوحدة الثالثة: التعرف إلى السوق</div>
+  <div class="highlight">
+    <p>عند التعرف إلى السوق نبحث عن الإجابة على هذه الأسئلة:</p>
+    <p style="margin-top:6px;font-size:14px;">
+      • من هم العملاء المحتملون؟ أعمارهم؟ جنسهم؟ أين يقيمون؟<br>
+      • من يؤثر في قرار شرائهم؟ أين ستجدهم؟<br>
+      • ما هي توجهات السوق؟ هل الطلب كافٍ ومستمر؟ احتمالات النمو؟
+    </p>
+  </div>
+
+  <div class="sec-title">📊 تحليل السوق — أربعة محاور</div>
+  <ul class="item-list">
+    <li><strong>1. البيئة الاقتصادية:</strong> القدرة الشرائية لدى عملائك، وهل من السهل التواصل إليهم، وأساليب إنفاقهم.</li>
+    <li><strong>2. البيئة الاجتماعية:</strong> أعمار عملائك، تركيبة الأسرة، عدد الأطفال، وأين يتمركزون.</li>
+    <li><strong>3. البيئة التنافسية:</strong> عدد منافسيك، حصصهم في السوق، مزاياهم التنافسية بالمقارنة بك.</li>
+    <li><strong>4. التحليل الرباعي SWOT:</strong> نقاط القوة، نقاط الضعف، الفرص، والتهديدات.</li>
+  </ul>
+
+  <div class="sec-title">🔷 تحليل SWOT (سوات)</div>
+  <div class="swot-grid">
+    <div class="swot-box sw-s">
+      <div class="swot-title">💪 نقاط القوة (Strengths)</div>
+      الخصائص والصفات التي ستميز المشروع المستقبلي بحيث تجعله قويًا مقارنةً بالمشاريع الأخرى.
+      <br><em style="font-size:12px;color:#555;">مثال: التميز بالجودة، التميز بالسعر، قرب الموقع، انخفاض التكلفة.</em>
+    </div>
+    <div class="swot-box sw-w">
+      <div class="swot-title">⚠️ نقاط الضعف (Weaknesses)</div>
+      الخصائص والأشياء التي يمكن أن يعانيها المشروع المستقبلي وتضعف موقفه.
+      <br><em style="font-size:12px;color:#555;">مثال: ارتفاع التكلفة، الاعتماد على مورد واحد، عدم توافر المهارات.</em>
+    </div>
+    <div class="swot-box sw-o">
+      <div class="swot-title">🌟 الفرص (Opportunities)</div>
+      التطورات المستقبلية التي ستؤثر إيجابًا في نجاح المشروع.
+      <br><em style="font-size:12px;color:#555;">مثال: خروج منافسين من السوق، دخول أسواق جديدة، الاستفادة من ابتكار.</em>
+    </div>
+    <div class="swot-box sw-t">
+      <div class="swot-title">⛔ التهديدات (Threats)</div>
+      الوقائع والأحداث التي قد تحدث مستقبلًا وتؤثر سلبًا في المشروع.
+      <br><em style="font-size:12px;color:#555;">مثال: ظهور منافسين جدد، اختفاء سلع مكملة، قوانين غير ملائمة.</em>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- CHAPTER 4 -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<div id="ch4">
+  <div class="ch-header">
+    <div class="ch-num">4</div>
+    <div>
+      <h2>الفصل الرابع: خطة الأعمال</h2>
+      <small>تعريف خطة الأعمال · فوائدها · مكوناتها · مصادر المعلومات · البحث على الإنترنت</small>
+    </div>
+  </div>
+
+  <!-- الوحدة 1: ما هي خطة الأعمال -->
+  <div class="sec-title">📌 الوحدة الأولى: ما هي خطة الأعمال؟</div>
+  <div class="cards">
+    <div class="card">
+      <span class="card-label label-def">تعريف 1</span>
+      <h3>خطة الأعمال</h3>
+      <p>عبارة عن وصف تفصيلي لما سيكون عليه المشروع في المستقبل.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-def">تعريف 2</span>
+      <h3>خطة الأعمال</h3>
+      <p>خارطة الطريق التي تنير درب المشروع وتضع له معالم المسير. المشروع الناجح هو الذي يسير وفق خطة محددة توصله إلى الأهداف المنشودة.</p>
+    </div>
+  </div>
+
+  <div class="sec-title">✅ فوائد خطة الأعمال</div>
+  <ul class="item-list">
+    <li><strong>1.</strong> تساعدك على ترتيب أفكارك؛ لأنها توضح لك المهام والأعمال التي يجب عليك القيام بها.</li>
+    <li><strong>2.</strong> تساعدك على معرفة تكاليف المشروع والإيرادات المتوقع جنيها — هل ستحقق أرباحًا أم لا.</li>
+    <li><strong>3.</strong> تساعدك على التعرف إلى السوق من خلال جمع معلومات عنه.</li>
+    <li><strong>4.</strong> تساعدك على وضوح الطريق بسبب وضع الأهداف مكتوبة.</li>
+    <li><strong>5.</strong> استطلاع الصعوبات والتحديات المتوقعة والاستعداد لها.</li>
+    <li><strong>6.</strong> إظهار الجدية في العمل من خلال تحديد المهام المطلوب القيام بها.</li>
+    <li><strong>7.</strong> تسهيل تقييم المشروع من قبل الآخرين للحصول على دعم أو تمويل.</li>
+  </ul>
+
+  <!-- الوحدة 2: مكونات خطة الأعمال -->
+  <div class="sec-title">📌 الوحدة الثانية: مكونات خطة الأعمال الستة</div>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-body">
+        <strong>الملخص التنفيذي</strong>
+        <p>يهدف إلى إقناع القراء بأن مشروعك يستحق التشجيع والدعم. يكتب فيه مختصرًا عامًا للنقاط الرئيسية. يجب أن يكون مختصرًا ولا يزيد على صفحة واحدة.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-body">
+        <strong>وصف المشروع ومنتجاته</strong>
+        <p>وصف تفصيلي يتضمن: ما هو المنتج الذي ستقدمه؟ ما هي المواد الخام والآلات المطلوبة؟ ما عدد الموظفين لديك؟ أين سيكون موقع المشروع؟</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-body">
+        <strong>وصف السوق</strong>
+        <p>تحديد عملائك (زبائنك) ممن سيشترون منتجك. تبيين أن هناك عددًا كافيًا من العملاء سيشترون منك. يشمل أيضًا تحليل المنافسين.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-body">
+        <strong>خطة التسويق</strong>
+        <p>كيف ستصل إلى عملائك بطريقة ناجحة؟ وصف وسائل التسويق المناسبة: منشورات، ملصقات إعلانية، التسويق عبر وسائل التواصل الاجتماعي، مواقع الإنترنت، أو تطبيقات الجوال.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">5</div>
+      <div class="step-body">
+        <strong>وصف الإدارة وإنجازاتك ومهاراتك الشخصية</strong>
+        <p>إظهار معلومات الإدارة لمشروعك. تبيين أنك الشخص المناسب لإنشاء المشروع وإدارته من خلال السيرة الذاتية وخبراتك المرتبطة بالمشروع.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">6</div>
+      <div class="step-body">
+        <strong>التقديرات والمؤشرات المالية</strong>
+        <p>تكاليف البداية (مجموع المصاريف قبل افتتاح المشروع) + تقديرات الربح أو الخسارة + الميزانية العامة + قائمة الدخل + جدول تدفق النقد + تحليل التعادل.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- الوحدة 3: مصادر المعلومات -->
+  <div class="sec-title">📌 الوحدة الثالثة: مصادر المعلومات لإنشاء المشروع</div>
+  <ul class="item-list">
+    <li><strong>1. الغرف التجارية:</strong> ثروة من المعلومات — أقسام واللجان المهتمة بفكرتك، نشرات دورية وإحصاءات. تساعدك على تأسيس مشروعك.</li>
+    <li><strong>2. المعارض التجارية:</strong> حضور المعارض ذات العلاقة بمشروعك — تتيح التواصل مع مئات الأشخاص ممن يشبهونك في التفكير.</li>
+    <li><strong>3. المجلات التجارية:</strong> لكل صناعة مجلة تجارية خاصة. تمكّنك من ملاحظة التوجهات الصناعية، ومعرفة الأخطاء لتجنبها.</li>
+    <li><strong>4. المقابلات الشخصية مع المجربين:</strong> لا شيء يضاهي التحدث مع الأشخاص المرتبطين بمشروعك المستقبلي. استهدف صنفين: العملاء والمنافسين المحتملين.</li>
+    <li><strong>5. الخبراء والمرشدون:</strong> الاستفادة من الخبراء في إدارة الأعمال، والجمعيات المهنية، والبحث عن التطبيقات التي يتواجد فيها المرشدون (Mentors) في مجال مشروعك.</li>
+    <li><strong>6. الجهات الداعمة:</strong> جهات داعمة ومتخصصة لدعم رواد الأعمال والمنشآت الصغيرة — تقدم الاستشارات والمعلومات والتسهيلات.</li>
+    <li><strong>7. المكتبات:</strong> المكتبات المتخصصة والعامة مصدر أساسي للمعلومات. قواعد البيانات فيها تتيح البحث السوقي للمشروع بسهولة.</li>
+    <li><strong>8. المجموعات والمنتديات عبر الإنترنت:</strong> مجموعات مهتمة بمشروعك. الإنترنت فسيح — نماذج خطط أعمال، دراسات الجدوى الصغرى، خطط تنفيذية وتشغيلية كاملة.</li>
+  </ul>
+
+  <!-- الوحدة 4: البحث على الإنترنت -->
+  <div class="sec-title">📌 الوحدة الرابعة: نصائح البحث عن المعلومات على الإنترنت</div>
+  <ul class="item-list">
+    <li><strong>1. تحديد الموضوع:</strong> قبل البحث العشوائي — حدد نوع المعلومات التي تحتاج إليها. هل تبحث عن إحصاءات؟ آراء؟ موضوع معين؟</li>
+    <li><strong>2. تحديد نقطة الانطلاق:</strong> الإنترنت يتضمن ثلاثة أنواع من نقاط الانطلاق: <strong>محركات البحث</strong> (جوجل، ياهو) · <strong>قواعد المعلومات</strong> (غير متاحة عبر محركات بعينها) · <strong>أدلة الموضوعات</strong>.</li>
+    <li><strong>3. بداية البحث:</strong> ابدأ بالتصنيفات الواسعة لفهم المصطلحات وطرق تنظيم المعلومات في مجال مشروعك.</li>
+    <li><strong>4. تقييم ما توصلت إليه:</strong> هل المعلومات التي وجدتها دقيقة؟ هل هي ملائمة من حيث الوقت؟ لا تتغاضَ عن خطوة التقييم.</li>
+    <li><strong>5. إعادة صياغة البحث:</strong> ركّز بحثك تدريجيًا حتى تجد ما يناسب مشروعك تحديدًا.</li>
+  </ul>
+
+  <!-- المؤشرات المالية -->
+  <div class="sec-title">💰 المؤشرات المالية الأساسية في خطة الأعمال</div>
+  <div class="cards">
+    <div class="card">
+      <span class="card-label label-def">مؤشر</span>
+      <h3>الميزانية العامة</h3>
+      <p>تقرير يضع تصورًا لأصول النشاط (الشركة) ومسؤوليات المالكين وحصصهم على مدى ثلاث سنوات قادمة على الأقل.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-def">مؤشر</span>
+      <h3>قائمة الدخل</h3>
+      <p>يسلط الضوء على صافي أرباح أو خسائر النشاط خلال مدة تتراوح من 3 إلى 5 سنوات.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-def">مؤشر</span>
+      <h3>جدول تدفق النقد</h3>
+      <p>يوضح أين ومتى يتم إنفاق النقد وجمعه خلال ثلاث سنوات قادمة.</p>
+    </div>
+    <div class="card">
+      <span class="card-label label-def">مؤشر</span>
+      <h3>تحليل التعادل</h3>
+      <p>يوضح النقطة من الزمن التي تبدأ فيها الشركة بجني الربح — يتم التوصل إليه عندما يكون إجمالي المبيعات معادلًا لإجمالي التكاليف.</p>
+    </div>
+  </div>
+
+</div><!-- end ch4 -->
+
+<div class="div"></div>
+<div class="highlight" style="text-align:center;">
+  <p>🎯 <strong>تذكّر دائمًا:</strong> العناصر الثلاثة لريادة الأعمال هي: <strong>حُر · إبداع · مخاطرة</strong></p>
+  <p style="margin-top:8px;font-size:13px;color:#777;">هذا الملخص مستخرج من الكتاب المقرر — صفحات 11 إلى 86 — الفصول الأول حتى الرابع</p>
+</div>
+
+</div><!-- end container -->
+
+<footer>
+  <p>📚 ملخص مبادئ ريادة الأعمال · الفصول 1–4 · إعداد مساعد الدراسة</p>
+  <p style="margin-top:4px;font-size:12px;">جميع المحتوى مستخرج من الكتاب المقرر — للاستخدام الأكاديمي فقط</p>
+</footer>
+
+</body>
+</html>
